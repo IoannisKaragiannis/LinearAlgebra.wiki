@@ -10,23 +10,21 @@ At least g++-4.9 compiler and C++14 enabled.
 ### Enable c++14
 
 **_Step 1_:**
-```
 On your Eclipse environment, configure syntax parser:
 
 Window -> Preferences -> C/C++ -> Build -> Settings -> Discovery -> CDT GCC Build-in Compiler Settings
 In the text box entitled "Command to get compiler specs" append -std=c++14
 The following screenshot displays the above mentioned settings
-```
 
 ![c++14 in Eclipse](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/c%2B%2B14_in_eclipse.png)
 
 **_Step 2_:**
-```
+
 Right click on your project:
 
 Properties -> C/C++ Build -> Settings -> Tool Settings -> GCC C++ Compiler -> Dialect
 Put -std=c++14 into text box entitled 'other dialect flags'as shown below:
-```
+
 ![c++14 in project](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/c%2B%2B14_in_project.png)
 
 ### Compile at least with g++-4.9
