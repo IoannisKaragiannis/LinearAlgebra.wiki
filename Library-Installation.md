@@ -6,7 +6,7 @@
 Download the current repository from the 'Clone or Download' button as shown below
 ![](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/download_repo.png)
 
-or even better, download the most recent release from [releases]().
+or even better, download the most recent release from [releases](https://github.com/IoannisKaragiannis/LinearAlgebra/releases).
 
 **_Step 2_:**
 
