@@ -1,6 +1,6 @@
 I have only been working on Eclipse running on Ubuntu 14.04, hence I will only provide you with instructions assuming your IDE is Eclipse. You should find it out yourself how to adopt these instructions for different IDEs.
 
-### PREREQUISITES
+- PREREQUISITES
 
 At least g++-4.9 compiler and C++14 enabled.
  
