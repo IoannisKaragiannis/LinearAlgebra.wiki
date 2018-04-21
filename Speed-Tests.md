@@ -1,10 +1,3 @@
-### UNIT TEST
-
-Look at the [unit test](https://github.com/IoannisKaragiannis/LinearAlgebra/tree/master/tests/unit_test) folder.
-
-
-### SPEED TESTS
-
 The following script reveals how simple it is to run the speed tests.
 
 ```c++
