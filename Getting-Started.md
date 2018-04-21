@@ -1,4 +1,4 @@
-<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="550" height="250">
+<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="500" height="250">
 
 I have only been working on Eclipse running on Ubuntu 14.04, hence I will only provide you with instructions assuming your IDE is Eclipse. You should find it out yourself how to adopt these instructions for different IDEs.
 
