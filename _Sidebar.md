@@ -5,6 +5,8 @@
 
 
 ## Example
+- [Example](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Example)
+
 
 ## Tests
 - [Unit Tests](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Unit-Tests)
