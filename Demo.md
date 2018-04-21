@@ -1,3 +1,5 @@
+<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="550" height="250">
+
 Look at the [demo](https://github.com/IoannisKaragiannis/LinearAlgebra/tree/master/demo) folder.
 
 
