@@ -1,3 +1,5 @@
+![LA](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png)
+
 Welcome to the LinearAlgebra wiki!
 
 
