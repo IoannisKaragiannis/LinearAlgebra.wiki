@@ -13,8 +13,8 @@ At least g++-4.9 compiler and C++14 enabled.
 On your Eclipse environment, configure syntax parser:
 
 Window -> Preferences -> C/C++ -> Build -> Settings -> Discovery -> CDT GCC Build-in Compiler Settings
-In the text box entitled "Command to get compiler specs" append -std=c++14
-The following screenshot displays the above mentioned settings
+In the text box entitled "Command to get compiler specs" append -std=c++14.
+The following screenshot displays the above mentioned settings.
 
 ![c++14 in Eclipse](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/c%2B%2B14_in_eclipse.png)
 
