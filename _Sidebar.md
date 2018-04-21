@@ -1,6 +1,6 @@
 ## Getting Started
 
--[Home](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki)
+- [Home](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki)
 - [Getting Started](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Getting-Started)
 - [Library Installation](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Library-Installation)
 
