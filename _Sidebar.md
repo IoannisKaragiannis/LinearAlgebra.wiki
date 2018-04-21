@@ -7,6 +7,7 @@
 
 ## Example
 - [Example](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Example)
+- [Demo](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Demo)
 
 
 ## Tests
