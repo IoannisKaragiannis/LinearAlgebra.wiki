@@ -13,4 +13,4 @@
 ## Extras
 - [Unit Tests](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Unit-Tests)
 - [Speed Tests](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Speed-Tests)
-- [Logs]
+- [Logs](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Logs)
