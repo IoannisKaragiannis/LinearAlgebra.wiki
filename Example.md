@@ -1,3 +1,5 @@
+<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="550" height="250">
+
 I have saved the *LinearAlgebra* under */usr/local/LinearAlgebra* directory.
 
 ```c++
