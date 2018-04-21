@@ -1,7 +1,6 @@
 ## Getting Started
 
-- Getting Started
-- [I'm an inline-style link](https://www.google.com)
+- [Getting Started](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Getting-Started)
 
 
 
