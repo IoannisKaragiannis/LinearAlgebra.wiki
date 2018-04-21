@@ -5,3 +5,7 @@
 
 
 ## Example
+
+## Tests
+- [Unit Tests](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Unit-Tests)
+- [Speed Tests](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Speed-Tests)
