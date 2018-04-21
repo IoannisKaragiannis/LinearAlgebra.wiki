@@ -46,8 +46,9 @@ $ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60
 ```
 In your Eclipse project force the compiler and the linker to be g++-4.9 as shown below
 ```
-![Screenshot](/images/LinearAlgebraLibrary/g++4.9_compiler.png)
-![Screenshot](/images/LinearAlgebraLibrary/g++-4.9_linker.png)
+![compiler](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/g%2B%2B4.9_compiler.png)
+
+![linker](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/g%2B%2B-4.9_linker.png)
 
 
 ### DOWNLOAD AND INSTALL *LinearAlgebra* LIB ON YOUR MACHINE
@@ -56,8 +57,7 @@ In your Eclipse project force the compiler and the linker to be g++-4.9 as shown
 ```
 Download the current repository from the 'Clone or Download' button as as shown below
 ```
-
-![Screenshot](/images/LinearAlgebraLibrary/download_repo.png)
+![](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/download_repo.png)
 
 
 **_Step 2_:**
