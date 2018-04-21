@@ -43,9 +43,8 @@ $ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60
 
 **_Step 2_:**
 
-```
 In your Eclipse project force the compiler and the linker to be g++-4.9 as shown below
-```
+
 ![compiler](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/g%2B%2B4.9_compiler.png)
 
 ![linker](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/g%2B%2B-4.9_linker.png)
