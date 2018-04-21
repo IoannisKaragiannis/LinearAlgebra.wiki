@@ -1,3 +1,3 @@
-<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="500" height="250">
+<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="400" height="180">
 
 Assuming you are using Linux, an error-log file will be stored under the _/tmp/LinearAlgebra/_ directory. This will be helpful to detect bugs in your code related to LinearAlgebra lib. If you are working on an OS other than Linux the functions within mylog.h file will not work. Since I haven't tested this library on Windows or Mac OS, I cannot guarantee anything.
