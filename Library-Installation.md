@@ -3,9 +3,10 @@
 ### Download the library
 
 **_Step 1_:**
-Download the current repository from the 'Clone or Download' button as as shown below
+Download the current repository from the 'Clone or Download' button as shown below
 ![](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/download_repo.png)
 
+or even better, download the most recent release from [releases]().
 
 **_Step 2_:**
 
