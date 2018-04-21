@@ -10,6 +10,7 @@
 - [Demo](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Demo)
 
 
-## Tests
+## Extras
 - [Unit Tests](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Unit-Tests)
 - [Speed Tests](https://github.com/IoannisKaragiannis/LinearAlgebra/wiki/Speed-Tests)
+- [Logs]
