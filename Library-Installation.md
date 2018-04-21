@@ -1,7 +1,5 @@
 **_Step 1_:**
-```
 Download the current repository from the 'Clone or Download' button as as shown below
-```
 ![](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/download_repo.png)
 
 
