@@ -16,7 +16,7 @@ In the text box entitled "Command to get compiler specs" append -std=c++14
 The following screenshot displays the above mentioned settings
 ```
 
-![Screenshot](../../images/LinearAlgebraLibrary/c++14_in_eclipse.png)
+![c++14 in Eclipse](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/c%2B%2B14_in_eclipse.png)
 
 **_Step 2_:**
 ```
