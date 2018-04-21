@@ -1,3 +1,5 @@
+<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="500" height="250">
+
 The following script reveals how simple it is to run the speed tests.
 
 ```c++
