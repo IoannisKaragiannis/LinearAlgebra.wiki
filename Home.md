@@ -1,4 +1,4 @@
-<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="550" height="250">
+<img src="https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/LA.png" width="500" height="250">
 
 
 Welcome to the LinearAlgebra wiki!
