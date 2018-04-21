@@ -1,4 +1,4 @@
 Welcome to the LinearAlgebra wiki!
 
 
-# What is the LinearAlgebra library?
+## What is the LinearAlgebra library?
