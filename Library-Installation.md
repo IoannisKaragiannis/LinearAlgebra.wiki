@@ -1,3 +1,5 @@
+### Download the library
+
 **_Step 1_:**
 Download the current repository from the 'Clone or Download' button as as shown below
 ![](https://github.com/IoannisKaragiannis/LinearAlgebra/blob/master/images/LinearAlgebraLibrary/download_repo.png)
@@ -27,7 +29,7 @@ $ rm -r LinearAlgebra-master.zip
 
 Now the *LinearAlgebra*  containing all the necessary header files should lay under the */your_path/LinearAlgebra* directory. Could it be more simple? You can always store the LinearAlgebra anywhere you prefer. Even in your project's directory. It's totally up to you.
 
-### LINK YOUR PROJECT WITH *LinearAlgebra* LIBRARY.
+### Link the library to your project
 
 In your project, add where necessary this line:
 
