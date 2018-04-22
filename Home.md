@@ -12,3 +12,6 @@ This library might be useful for projects within the field of signal/image proce
 machine learning, and in general in any kind of academic/scientific project. 
 
 This is a header-only library which means you don't have to worry about different platforms where the library might be used. This header-only library simplifies the build process. You don't need to build the library, and you don't need to specify the compiled library during the link step of the build. 
+
+## Note
+_Inside the Vec class the MAX_ACCEPTABLE_VECTOR_SIZE variable is defined. This variable is set to 16000. Bare in mind that a vector of this size, given that it contains double values, would require 128 [KB] of memory. Respectively a 16000x16000 matrix would take 2 [GB] of memory for the instantiation of a single matrix object. Not to mention the CPU usage in case one decides to invert or multiply such large matrices. Therefore, this variable is introduced in order to protect non-experienced users from destroying their computer's memory. If you indeed have way more resources (RAM, CPU, etc.) than this library assumes, you can go under your responsibility and increase the value of this variable._
