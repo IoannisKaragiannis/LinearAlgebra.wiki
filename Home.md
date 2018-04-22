@@ -9,6 +9,6 @@ Welcome to the LinearAlgebra wiki!
 It's an easy-to-install linear algebra library. It consists of two major classes, _**Vec**_ standing for vector
 and _**Mat**_ standing for matrix together with a set of accompanying functions and operations.
 This library might be useful for projects within the field of signal/image processing,
-machine learning, and in general in any kind of academic/scientific project. Here is a footnote reference,[^1] and another.[^longnote]
+machine learning, and in general in any kind of academic/scientific project. 
 
 This is a header-only library which means you don't have to worry about different platforms where the library might be used. This header-only library simplifies the build process. You don't need to build the library, and you don't need to specify the compiled library during the link step of the build. 
